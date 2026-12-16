@@ -6,6 +6,8 @@
 [![Redbook](https://img.shields.io/badge/ANITABI%20%E5%B0%8F%E7%BA%A2%E4%B9%A6-ANITABI?style=for-the-badge&logo=xiaohongshu&logoColor=red&color=ffd8d9)](https://xhslink.cn/m/9YZw5q0EvDx)
 [![Weibo](https://img.shields.io/badge/ANITABI%20WEIBO-ANITABI?style=for-the-badge&logo=sinaweibo&logoColor=red&color=EEEA62)](https://weibo.com/u/5887774003)
 
+[Download on the App Store](https://apps.apple.com/app/id6786739692)
+
 ## 动画巡礼地图
 
 地址： https://anitabi.cn/map
